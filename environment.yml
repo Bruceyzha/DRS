@@ -1,0 +1,20 @@
+name: drs
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.3.*
+  - torchvision=0.18.*
+  - torchaudio=2.3.*
+  - pytorch-cuda=12.1
+  - pip
+  - numpy
+  - pip:
+      - transformers==4.43.5
+      - datasets==2.20.0
+      - sentencepiece==0.2.0
+      - pynvml==11.5.0
+      - tqdm==4.66.5
